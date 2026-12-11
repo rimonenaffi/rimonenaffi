@@ -18,7 +18,7 @@
 - 🎓 B.Sc. in **Computer Science** at **MTI University** — Cairo, Egypt
 - 🛠️ Building backend systems and web apps with **PHP, JavaScript & Python**
 - 🔐 Learning **Cybersecurity** — web security, networking & Linux
-- 🏢 Member of [**Nexora Agency**](https://github.com/NexoraAgency-EG) — contributing to real client projects
+- 🏢 building my empire [**Nexora Agency**](https:nexora-portal.com) — one project at a time.
 - 🌱 Currently learning: **Laravel · Docker · Linux administration · Web pentesting**
 - 💬 Ask me about: **Backend, Web Security, IT basics**
 
