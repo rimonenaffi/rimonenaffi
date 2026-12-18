@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rimon 👋</h1>
-<h3 align="center">CS Student @ MTI University · Backend Developer · Cybersecurity Learner</h3>
+<h3 align="center">CS Student @ MTI University · Backend Developer · Cybersecurity </h3>
 
 <p align="center">
   <a href="https://rimone.me"><img src="https://img.shields.io/badge/Website-rimone.me-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
@@ -16,9 +16,9 @@
 ### 🧑‍💻 About Me
 
 - 🎓 B.Sc. in **Computer Science** at **MTI University** — Cairo, Egypt
-- 🛠️ Building backend systems and web apps with **PHP, JavaScript & Python**
-- 🔐 Learning **Cybersecurity** — web security, networking & Linux
 - 🏢 building my empire [**Nexora Agency**](https:nexora-portal.com) — one project at a time.
+- 🛠️ Building backend systems and web apps with **PHP, JavaScript & Python**
+- 🔐 Practicing **Cybersecurity** — web security, networking & Linux
 - 🌱 Currently learning: **Laravel · Docker · Linux administration · Web pentesting**
 - 💬 Ask me about: **Backend, Web Security, IT basics**
 
